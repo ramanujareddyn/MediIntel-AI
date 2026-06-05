@@ -1,33 +1,21 @@
-from fastapi import FastAPI
+from fastapi import FastAPI, UploadFile, File
+import fitz
 
 app = FastAPI()
 
-# Home route
-@app.get("/")
-def home():
-    return {"message": "MediIntel AI Backend Running"}
+@app.post("/upload-report")
+async def upload_report(file: UploadFile = File(...)):
 
-# About route
-@app.get("/about")
-def about():
-    return {"project": "Healthcare AI Assistant"}
+    contents = await file.read()
 
-# Dynamic route
-@app.get("/patient/{patient_id}")
-def get_patient(patient_id: int):
-    return {"patient_id": patient_id}
+    pdf = fitz.open(stream=contents, filetype="pdf")
 
-# Query parameter route
-@app.get("/predict")
-def predict(age: int, cholesterol: int):
+    extracted_text = ""
 
-    if cholesterol > 200:
-        risk = "High"
-    else:
-        risk = "Low"
+    for page in pdf:
+        extracted_text += page.get_text()
 
     return {
-        "age": age,
-        "cholesterol": cholesterol,
-        "risk": risk
+        "filename": file.filename,
+        "text": extracted_text[:1000]
     }

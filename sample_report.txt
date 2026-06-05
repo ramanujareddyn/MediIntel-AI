@@ -1,0 +1,11 @@
+Patient Name: John Doe
+
+Age: 55
+
+Blood Pressure: 145
+
+Cholesterol: 245
+
+Glucose: 135
+
+Heart Rate: 88
