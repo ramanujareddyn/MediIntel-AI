@@ -150,20 +150,48 @@ with tab2:
                 use_container_width=True
             )
 
+            if risk_level == "High":
+                st.error(
+                    f"Risk Level: {risk_level}"
+                )
+            elif risk_level == "Moderate":
+                st.warning(
+                    f"Risk Level: {risk_level}"
+                )
+            else:
+                st.success(
+                    f"Risk Level: {risk_level}"
+                )
+
             st.subheader(
-                "Clinical Summary"
+                "Clinical Alerts"
             )
 
-            st.info(
-                f"""
-Risk Level: {risk_level}
+            if "alerts" in data:
+                for alert in data["alerts"]:
+                    severity = alert["severity"]
+                    message = alert["message"]
 
-Risk Score: {risk_score}
+                    if severity == "CRITICAL":
+                        st.error("🚨 " + message)
+                    elif severity == "HIGH":
+                        st.warning("⚠ " + message)
+                    else:
+                        st.info("ℹ " + message)
 
-Recommendation Count:
-{len(recommendations)}
+            st.subheader(
+                "Clinical Decision Summary"
+            )
+
+            summary = f"""
+Patient Risk Level: {risk_level}
+
+Alerts Generated: {len(data.get('alerts', []))}
+
+Recommendations: {len(recommendations)}
 """
-            )
+
+            st.info(summary)
 
             st.subheader(
                 "Extracted Entities"

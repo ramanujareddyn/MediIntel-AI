@@ -153,5 +153,19 @@
             "glucose": "135"
         },
         "user": "admin"
+    },
+    {
+        "filename": "saample.pdf",
+        "risk_score": 1,
+        "risk_level": "Moderate",
+        "entities": {
+            "hemoglobin": "80",
+            "cholesterol": "245",
+            "glucose": "135",
+            "diseases": [],
+            "symptoms": [],
+            "medications": []
+        },
+        "user": "admin"
     }
 ]

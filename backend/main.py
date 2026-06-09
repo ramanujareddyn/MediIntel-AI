@@ -10,6 +10,7 @@ from backend.extractor import extract_medical_entities
 from backend.rag import search_medical_knowledge
 from backend.recommender import generate_recommendations
 from backend.report_generator import generate_pdf_report
+from backend.alerts import generate_alerts
 from backend.explainer import explain_prediction
 from backend.explainer_text import generate_clinical_explanation
 from backend.chatbot import clinical_chat
@@ -114,6 +115,11 @@ async def upload_report(file: UploadFile = File(...)):
         )
     )
 
+    alerts = generate_alerts(
+        entities,
+        level
+    )
+
     generate_pdf_report(
         file.filename,
         score,
@@ -142,7 +148,8 @@ async def upload_report(file: UploadFile = File(...)):
         "risk_level": level,
         "recommendations": recommendations,
         "explanation": explanation,
-        "clinical_explanation": clinical_explanation
+        "clinical_explanation": clinical_explanation,
+        "alerts": alerts
     }
 
 
