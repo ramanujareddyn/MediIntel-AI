@@ -1,0 +1,157 @@
+[
+    {
+        "filename": "saample.pdf",
+        "entities": {
+            "hemoglobin": "80",
+            "cholesterol": "245",
+            "glucose": "135"
+        },
+        "risk_score": 1,
+        "risk_level": "Moderate",
+        "recommendations": [
+            "Elevated glucose levels may indicate diabetes risk.",
+            "High cholesterol increases the risk of heart disease.",
+            "Regular exercise and healthy diet reduce cardiovascular complications."
+        ],
+        "explanation": {
+            "age": -0.037,
+            "sex": 1.0471,
+            "cp": -0.6939,
+            "trestbps": 2.3486,
+            "chol": 0.0074,
+            "fbs": -0.1478,
+            "restecg": -0.17,
+            "thalach": -4.332,
+            "exang": 0.2928,
+            "oldpeak": 0.7636,
+            "slope": -0.7343,
+            "ca": 0.611,
+            "thal": 2.5594
+        },
+        "created_at": "2026-06-08T09:40:23.044766+00:00"
+    },
+    {
+        "filename": "saample.pdf",
+        "entities": {
+            "hemoglobin": "80",
+            "cholesterol": "245",
+            "glucose": "135"
+        },
+        "risk_score": 1,
+        "risk_level": "Moderate",
+        "recommendations": [
+            "Elevated glucose levels may indicate diabetes risk.",
+            "High cholesterol increases the risk of heart disease.",
+            "Regular exercise and healthy diet reduce cardiovascular complications."
+        ],
+        "explanation": {
+            "age": -0.037,
+            "sex": 1.0471,
+            "cp": -0.6939,
+            "trestbps": 2.3486,
+            "chol": 0.0074,
+            "fbs": -0.1478,
+            "restecg": -0.17,
+            "thalach": -4.332,
+            "exang": 0.2928,
+            "oldpeak": 0.7636,
+            "slope": -0.7343,
+            "ca": 0.611,
+            "thal": 2.5594
+        },
+        "created_at": "2026-06-08T09:40:31.241521+00:00"
+    },
+    {
+        "filename": "sample.pdf",
+        "entities": {
+            "cholesterol": "245",
+            "glucose": "135"
+        },
+        "risk_score": 1,
+        "risk_level": "Moderate",
+        "recommendations": [
+            "High cholesterol increases the risk of heart disease.",
+            "Regular exercise and healthy diet reduce cardiovascular complications.",
+            "Elevated glucose levels may indicate diabetes risk."
+        ],
+        "explanation": {
+            "age": -0.037,
+            "sex": 1.0471,
+            "cp": -0.6939,
+            "trestbps": 2.3486,
+            "chol": 0.0074,
+            "fbs": -0.1478,
+            "restecg": -0.17,
+            "thalach": -4.332,
+            "exang": 0.2928,
+            "oldpeak": 0.7636,
+            "slope": -0.7343,
+            "ca": 0.611,
+            "thal": 2.5594
+        },
+        "created_at": "2026-06-08T09:49:02.317247+00:00"
+    },
+    {
+        "filename": "saample.pdf",
+        "risk_score": 1,
+        "risk_level": "Moderate",
+        "entities": {
+            "hemoglobin": "80",
+            "cholesterol": "245",
+            "glucose": "135"
+        },
+        "user": "admin"
+    },
+    {
+        "filename": "saample.pdf",
+        "risk_score": 1,
+        "risk_level": "Moderate",
+        "entities": {
+            "hemoglobin": "80",
+            "cholesterol": "245",
+            "glucose": "135"
+        },
+        "user": "admin"
+    },
+    {
+        "filename": "saample.pdf",
+        "risk_score": 1,
+        "risk_level": "Moderate",
+        "entities": {
+            "hemoglobin": "80",
+            "cholesterol": "245",
+            "glucose": "135"
+        },
+        "user": "admin"
+    },
+    {
+        "filename": "sample.pdf",
+        "risk_score": 1,
+        "risk_level": "Moderate",
+        "entities": {
+            "cholesterol": "245",
+            "glucose": "135"
+        },
+        "user": "admin"
+    },
+    {
+        "filename": "sample.pdf",
+        "risk_score": 1,
+        "risk_level": "Moderate",
+        "entities": {
+            "cholesterol": "245",
+            "glucose": "135"
+        },
+        "user": "admin"
+    },
+    {
+        "filename": "sample.pdf",
+        "risk_score": 1,
+        "risk_level": "Moderate",
+        "entities": {
+            "cholesterol": "245",
+            "glucose": "135"
+        },
+        "user": "admin"
+    }
+]
