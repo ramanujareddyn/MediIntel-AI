@@ -27,17 +27,18 @@ else:
 semantic_model = None
 semantic_index = None
 
-try:
-    import faiss
-    from sentence_transformers import SentenceTransformer
+if os.environ.get("ENABLE_SEMANTIC_RAG") == "1":
+    try:
+        import faiss
+        from sentence_transformers import SentenceTransformer
 
-    semantic_model = SentenceTransformer("all-MiniLM-L6-v2")
-    embeddings = semantic_model.encode(documents)
-    semantic_index = faiss.IndexFlatL2(embeddings.shape[1])
-    semantic_index.add(np.array(embeddings))
-except Exception:
-    semantic_model = None
-    semantic_index = None
+        semantic_model = SentenceTransformer("all-MiniLM-L6-v2")
+        embeddings = semantic_model.encode(documents)
+        semantic_index = faiss.IndexFlatL2(embeddings.shape[1])
+        semantic_index.add(np.array(embeddings))
+    except Exception:
+        semantic_model = None
+        semantic_index = None
 
 
 def keyword_search(query):
